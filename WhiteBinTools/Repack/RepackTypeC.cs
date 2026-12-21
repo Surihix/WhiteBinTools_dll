@@ -125,7 +125,7 @@ namespace WhiteBinTools.Repack
             }
 
             WhiteBinToolsLogger.WriteLog("");
-            WhiteBinToolsLogger.WriteLog($"Finished repacking file(s) to \"{whiteBinName}\"");
+            WhiteBinToolsLogger.WriteLog($"Finished repacking directory to \"{whiteBinName}\"");
         }
     }
 }
